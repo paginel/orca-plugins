@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "Paginel",
+  "owner": "paginel",
+  "plugins": [
+    {
+      "id": "paginel.paginel-text",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "dc3c3384460032903ed9bc8ac506a3cadb0a1adf",
+          "contentHash": "8b323912cfb1adfffc002bd9b3dc9c94db2a8ebeaa2275a318ce3bb42eada5f0",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Paginel Text",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Paginel",
+              "detail": ".docx"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Paginel",
+              "detail": ".md, .markdown"
+            }
+          ],
+          "fileTypes": [
+            "docx",
+            "md",
+            "markdown"
+          ],
+          "editorFileTypes": [
+            "docx",
+            "md",
+            "markdown"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/paginel-text/icon.png",
+              "alt": "Paginel Text icon",
+              "sha256": "ece9033ef0aee692a641dff5c7e4b60792c5ca4ae598f737b3c5d6206a3e54bb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/paginel-text/word.png",
+                "alt": "A Word document open in Paginel inside Orca, in the Edit view, with the menus and the formatting toolbar",
+                "sha256": "102caccebde413e757ddc7692dc02b826618da0659a7d9463771160d11af24ec",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/paginel-text/markdown.png",
+                "alt": "A Markdown report written by an agent, shown laid out in Paginel's Edit view inside Orca",
+                "sha256": "376f2851105c752224762a3c26c7ad683cb203aad9971d85fc910196bef41ec8",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "LicenseRef-Proprietary",
+          "repository": "https://github.com/paginel/orca-plugins",
+          "homepage": "https://paginel.com",
+          "updatedAt": "2026-11-10"
+        }
+      ],
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/paginel/orca-plugins.git",
+        "ref": "main",
+        "path": "plugins/paginel-text"
+      },
+      "description": "Edit Word (.docx) and Markdown files with Paginel: Markdown, Web, Edit and PDF views, faithful Word saving, PDF export. Everything runs on this computer, without network.",
+      "categories": [
+        "editors"
+      ]
+    }
+  ]
+}
