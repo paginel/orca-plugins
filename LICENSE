@@ -1,0 +1,36 @@
+Paginel Text pour Orca — licence d'utilisation (PROJET, à valider par l'auteur)
+Paginel Text for Orca — license to use (DRAFT, pending the author's approval)
+
+Copyright (c) 2026 Jeremy Laviole. Tous droits réservés. All rights reserved.
+
+—— Français ——
+
+Ce plugin est un logiciel propriétaire, gratuit. L'auteur vous autorise à l'installer et à l'utiliser,
+pour vos besoins personnels ou professionnels, tant que vous respectez ces conditions :
+
+1. Vous ne pouvez pas le copier (hors la copie nécessaire à son installation, et ce que permettent les
+   conditions d'utilisation de GitHub : l'afficher et le copier (« fork ») sur GitHub), le modifier, le
+   décompiler, le redistribuer, le revendre ni le sous-licencier.
+2. Il est fourni « en l'état », sans garantie. L'auteur n'est pas responsable des pertes de données ou
+   de tout autre dommage lié à son usage ; gardez des copies de vos fichiers.
+3. Le service en ligne Paginel (paginel.com) est régi par ses propres conditions.
+4. Les composants de tiers inclus (bibliothèques, polices) restent soumis à leur propre licence :
+   voir editor/licences.json.
+
+Toute autre utilisation est interdite sans l'autorisation écrite préalable de l'auteur.
+
+—— English ——
+
+This plugin is free, proprietary software. The author allows you to install and use it, for personal
+or professional purposes, as long as you respect these terms:
+
+1. You may not copy it (except the copy needed to install it, and what GitHub's Terms of Service allow:
+   viewing it and copying ("forking") it on GitHub), modify, decompile, redistribute, resell or
+   sublicense it.
+2. It is provided "as is", without warranty. The author is not liable for data loss or any other damage
+   arising from its use; keep copies of your files.
+3. The Paginel online service (paginel.com) is governed by its own terms.
+4. The third-party components it includes (libraries, fonts) remain under their own licenses:
+   see editor/licences.json.
+
+Any other use is forbidden without the author's prior written permission.

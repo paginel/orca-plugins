@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "id": "paginel-text",
+  "name": "Paginel Text",
+  "version": "0.1.0",
+  "description": "Edit Word (.docx) and Markdown files with Paginel: Markdown, Web, Edit and PDF views, faithful Word saving, PDF export. Everything runs on this computer, without network.",
+  "author": {
+    "name": "Paginel",
+    "url": "https://paginel.com"
+  },
+  "homepage": "https://paginel.com",
+  "icon": "icon.png",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "docx",
+        "title": "Paginel",
+        "extensions": [".docx"],
+        "entry": "editor/index.html",
+        "contentKind": "bytes",
+        "frame": "isolated",
+        "priority": "default"
+      },
+      {
+        "id": "markdown",
+        "title": "Paginel",
+        "extensions": [".md", ".markdown"],
+        "entry": "editor/index.html",
+        "contentKind": "text",
+        "frame": "isolated",
+        "priority": "option"
+      }
+    ]
+  }
+}
