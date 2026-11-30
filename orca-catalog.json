@@ -8,6 +8,66 @@
       "id": "paginel.paginel-text",
       "releases": [
         {
+          "version": "0.1.1",
+          "commit": "793085227e9c04c6cf58122f23a42027dd0de9c7",
+          "contentHash": "fee2f571de6293c4db26e842bdd407c04076db311483b730c69bf34b263cc3fe",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Paginel Text",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Paginel",
+              "detail": ".docx"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Paginel",
+              "detail": ".md, .markdown"
+            }
+          ],
+          "fileTypes": [
+            "docx",
+            "md",
+            "markdown"
+          ],
+          "editorFileTypes": [
+            "docx",
+            "md",
+            "markdown"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/paginel-text/icon.png",
+              "alt": "Paginel Text icon",
+              "sha256": "ece9033ef0aee692a641dff5c7e4b60792c5ca4ae598f737b3c5d6206a3e54bb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/paginel-text/word.png",
+                "alt": "A Word document open in Paginel inside Orca, in the Edit view, with the menus and the formatting toolbar",
+                "sha256": "102caccebde413e757ddc7692dc02b826618da0659a7d9463771160d11af24ec",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/paginel-text/markdown.png",
+                "alt": "A Markdown report written by an agent, shown laid out in Paginel's Edit view inside Orca",
+                "sha256": "376f2851105c752224762a3c26c7ad683cb203aad9971d85fc910196bef41ec8",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "LicenseRef-Proprietary",
+          "repository": "https://github.com/paginel/orca-plugins",
+          "homepage": "https://paginel.com",
+          "updatedAt": "2026-11-30",
+          "changelog": "0.1.1 : moteur à jour (formats Paginel, .pformat), interface du 30/11 ; un .md enregistré prend le titre du document, un document en mode Format part en Word aplati."
+        },
+        {
           "version": "0.1.0",
           "commit": "dc3c3384460032903ed9bc8ac506a3cadb0a1adf",
           "contentHash": "8b323912cfb1adfffc002bd9b3dc9c94db2a8ebeaa2275a318ce3bb42eada5f0",
