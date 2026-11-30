@@ -1,0 +1,1 @@
+function e(e){return typeof document>`u`?null:document.querySelector(`meta[name="${e}"]`)?.content||null}function t(){let t=e(`paginel-rights`);return t===`read`||t===`comment`}export{t as n,e as t};

@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "paginel-text",
   "name": "Paginel Text",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Edit Word (.docx) and Markdown files with Paginel: Markdown, Web, Edit and PDF views, faithful Word saving, PDF export. Everything runs on this computer, without network.",
   "author": {
     "name": "Paginel",

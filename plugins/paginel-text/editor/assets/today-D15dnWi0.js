@@ -1,0 +1,1 @@
+import{o as e}from"./index-DNJ1sLfg.js";function t(t){if(!t.includes(`"style"`))return t;try{let n=JSON.parse(t);if(!n.style)return t;let r=e(n);return r===n?t:JSON.stringify(r)}catch{return t}}export{t};
