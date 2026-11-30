@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "paginel-text",
   "name": "Paginel Text",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Edit Word (.docx) and Markdown files with Paginel: Markdown, Web, Edit and PDF views, faithful Word saving, PDF export. Everything runs on this computer, without network.",
   "author": {
     "name": "Paginel",
@@ -15,6 +15,7 @@
   },
   "execution": "sandboxed-ui",
   "pluginApi": 1,
+  "capabilities": [{ "kind": "storage:own" }],
   "contributes": {
     "customEditors": [
       {
